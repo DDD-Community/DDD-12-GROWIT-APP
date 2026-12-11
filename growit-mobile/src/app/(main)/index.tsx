@@ -12,7 +12,7 @@ export default function MainScreen() {
       {/* 상단 safe area */}
       <View style={[styles.topSafeArea, { height: insets.top }]} />
       {/* WebView 콘텐츠 */}
-      <MainWebView uri={`${WEB_URL}/home`} />
+      <MainWebView uri={`${WEB_URL}/recap/index.html?intro=1`} />
       {/* 하단 safe area */}
       <View style={[styles.bottomSafeArea, { height: insets.bottom }]} />
     </View>
